@@ -32,39 +32,15 @@
 - **Credits Earned:** 90.5
 - **Academic Highlight:** GPA 3.94 / 4.5 (15th out of 43) in Fall 2020
 
-> **Selected Coursework**
->
-> - **Electronic Engineering:** Circuit Analysis 1 & 2, Electronic Circuits 1, Digital Engineering & Lab, Introduction to Semiconductor Design, Basic Electronics Laboratory, Electronic Circuits Laboratory, Electromagnetic Fields 1, Communication Systems, Signals and Systems
-> - **Programming & Engineering:** Computer Programming Languages (C/C++), Introduction to Electronic Engineering
+> **Selected Coursework:** Circuit Analysis 1 & 2, Electronic Circuits 1 & Lab, Electromagnetic Fields 1, Digital Engineering & Lab, Introduction to Semiconductor Design, Signals and Systems, Communication Systems, C/C++ Programming
 
 ---
 
 ## 🏆 SCHOLARSHIPS & AWARDS
 
-### **Extreme Environment Semiconductor Packaging Specialized Track & Merit Scholarship**
-
-- **Organization:** ULTRA Semiconductor Specialized University Project Group, Gyeongsang National University
-- **Period:** March 2026 – Present
-- Selected for the specialized semiconductor packaging convergence program and awarded a merit-based scholarship.
-- The program focuses on semiconductor packaging technologies and reliability under extreme operating environments.
-
-### **University Non-Curricular Merit Scholarship**
-
-- **Organization:** Engineering Education Innovation Center, Gyeongsang National University
-- **Date:** August 2020
-- Awarded for performance and participation in an engineering education program.
-
-### **Gyeocheok Academic Scholarship (Type C1 & C2)**
-
-- **Organization:** Gyeongsang National University
-- **Period:** Fall 2020 / Fall 2021
-- Awarded based on academic performance.
-
-### **Encouragement Award – Raspberry Pi Education Program**
-
-- **Organization:** Engineering Education Innovation Center, Gyeongsang National University
-- **Date:** August 2020
-- Awarded to a 3-person team for an embedded system project based on Raspberry Pi and ultrasonic sensing.
+- **Extreme Environment Semiconductor Packaging Specialized Track & Merit Scholarship** — ULTRA Semiconductor Specialized University Project Group, GNU (March 2026 – Present)
+- **Gyeocheok Academic Scholarship (Type C1 & C2)** — GNU (Fall 2020 / Fall 2021)
+- **Encouragement Award, Raspberry Pi Education Program** (3-person team) — Engineering Education Innovation Center, GNU (August 2020)
 
 ---
 
@@ -84,7 +60,6 @@
 
 *October 2026 – Present*
 
-- Joined the laboratory as an undergraduate researcher in October 2026.
 - Studying the literature on **oxide-based resistive switching memory (RRAM)**: device structures, switching mechanisms, and measurement conditions.
 
 ### **Research Intern | Gwangju Institute of Science and Technology (GIST)**
@@ -93,20 +68,8 @@
 
 *July 2026 – August 2026 (internship program July 6–31, extended participation in August)*
 
-#### FPGA / SNN / Neuromorphic Hardware
-
-- Participated in research activities related to an **FPGA-based Spiking Neural Network (SNN) accelerator** and neuromorphic computing.
-- Worked through the **HLS-based synthesis flow** (Vivado / Vitis HLS) and reviewed FPGA resource utilization reports to understand implementation characteristics.
-- Explored **LLM-assisted code transformation** in hardware-oriented development workflows.
-- Conducted literature review on **Spiking Neural Networks and neuromorphic hardware architectures**, focusing on key concepts, architectures, and hardware implementation approaches.
-
-#### LLM Bias Analysis
-
-- Supported research on **LLM bias analysis** during the initial phase of the internship.
-- Conducted **academic literature screening** to identify relevant research and organize technical findings.
-- Performed **qualitative data coding and sentence-level labeling** according to a predefined research framework.
-- Supported **codebook verification and data organization** for subsequent analysis.
-- Gained practical experience with research workflows involving literature review, qualitative coding, structured data labeling, and LLM-related research.
+- Participated in research on an **FPGA-based Spiking Neural Network (SNN) accelerator**: worked through the Vivado / Vitis HLS synthesis flow and reviewed FPGA resource-utilization reports.
+- Supported **LLM bias analysis**: literature screening, qualitative coding, sentence-level labeling, and codebook verification.
 
 ---
 
@@ -118,18 +81,10 @@
 
 *September 2026 – December 2026*
 
-#### Project Overview
-
-Comparing a rigid polystyrene (PS) and an elastomeric SEBS top protective layer on perovskite thin films under repeated high/low-temperature thermal cycling, with structural, surface, and optical analysis before and after cycling.
-
-#### Contributions
-
-- Served as **research and literature lead** in a 5-member team; prepared the proposal and presentation for the first advisor meeting.
-- Surveyed published **thermal-cycling test conditions** (temperature range, ramp rate, dwell time, cycle count, atmosphere; ISOS-T-3) and proposed a −40 to 85 °C first screening range.
-- Selected comparable polymers by **degree of polymerization** (PS and SEBS).
-- Verified published **spin-coating and drying conditions** for PS and SEBS layers; practiced perovskite spin-coating with anti-solvent treatment.
-- Wrote the **mid-term presentation script** and Q&A sheet.
-- Team work included **XRD, GIWAXS, SEM, and UV–Vis** characterization of coated films before thermal cycling.
+- Comparing polystyrene (PS) and SEBS protective layers on perovskite films for reliability under thermal cycling.
+- **Research and literature lead**: surveyed thermal-cycling test conditions (ISOS-T-3), proposed a −40 to 85 °C first screening range, and matched the polymers by degree of polymerization.
+- Verified published spin-coating and drying conditions; practiced perovskite spin-coating with anti-solvent treatment.
+- Team work included XRD, GIWAXS, SEM, and UV–Vis characterization of coated films before thermal cycling.
 
 ### **Ultrasonic Time-of-Flight (ToF) Based Real-Time Dimensional Measurement System**
 
@@ -137,66 +92,16 @@ Comparing a rigid polystyrene (PS) and an elastomeric SEBS top protective layer 
 
 *July 2020 – August 2020*
 
-#### Project Overview
-
-Developed an embedded measurement system using Raspberry Pi and ultrasonic sensing to estimate physical object dimensions in real time.
-
-#### Contributions
-
-- Developed a **Raspberry Pi-based embedded measurement system** using HC-SR04 ultrasonic sensors.
-- Implemented **Python-based GPIO control** for ultrasonic sensor interfacing and distance measurement.
-- Applied the **Time-of-Flight (ToF) principle** to estimate the distance between the sensor and the target object.
-- Integrated ultrasonic sensors, Raspberry Pi hardware, a 16×2 LCD display, breadboard circuitry, and jumper-wire connections.
-- Processed sensor measurements to estimate physical object dimensions.
-- Displayed measurement results through the LCD interface.
-- Performed basic sensor measurement and calibration during the experimental process.
-- Gained practical experience in embedded programming, sensor interfacing, hardware integration, measurement systems, and experimental debugging.
-- Received an **Encouragement Award** in the Raspberry Pi education program.
-
-**GitHub Repository:**  
-[Ultrasonic-ToF-Dimension-Measurement](https://github.com/Taeyoonkin1g/Ultrasonic-ToF-Dimension-Measurement)
+- Built a Raspberry Pi measurement system with HC-SR04 ultrasonic sensors and a 16×2 LCD, using Python GPIO control and basic calibration.
+- **Repository:** [Ultrasonic-ToF-Dimension-Measurement](https://github.com/Taeyoonkin1g/Ultrasonic-ToF-Dimension-Measurement)
 
 ---
 
 ## 💻 TECHNICAL SKILLS
 
-### **Hardware & FPGA**
-
-- Vivado / Vitis HLS
-- High-Level Synthesis (HLS)
-- FPGA Resource Utilization Reports
-- Synthesis and Hardware Implementation Workflow
-- Basic SNN / Neuromorphic Hardware Concepts
-
-### **Embedded Systems**
-
-- Raspberry Pi
-- Python
-- GPIO
-- HC-SR04 Ultrasonic Sensors
-- 16×2 LCD Interface
-- Embedded Hardware Integration
-- Sensor Measurement and Basic Calibration
-
-### **Circuit & Semiconductor**
-
-- Cadence PSpice
-- DC / AC Sweep
-- Transient Analysis
-- Parametric Analysis
-- Basic Semiconductor Device Characterization
-- I-V / C-V Curve Analysis
-- Basic Semiconductor Device Physics
-- Perovskite Thin-Film Spin-Coating (team practice)
-- Thermal-Cycling Test Condition Design (literature-based)
-
-### **Programming & Development Tools**
-
-- Python
-- C / C++
-- Git / GitHub
-- Vivado / Vitis HLS
-- Cadence PSpice
+- **Hardware & FPGA:** Vivado / Vitis HLS, Raspberry Pi
+- **Circuit & Semiconductor:** Cadence PSpice (DC/AC sweep, transient, parametric), I-V / C-V analysis basics, perovskite spin-coating (team practice)
+- **Programming:** Python, C / C++, Git / GitHub
 
 ---
 
@@ -204,25 +109,3 @@ Developed an embedded measurement system using Raspberry Pi and ultrasonic sensi
 
 - **IBM Enterprise Design Thinking Practitioner** — IBM (September 2026)
 - **Semiconductor Fab Equipment & Process Practical Training (10 h)** — GNU Semiconductor Specialized University Project Group (October 2026)
-
----
-
-## 📚 RESEARCH & TECHNICAL ACTIVITIES
-
-### **Technical Literature Review**
-
-- Reviewed academic literature related to **Spiking Neural Networks, neuromorphic computing, and hardware acceleration**.
-- Focused on understanding research objectives, system architectures, hardware implementation approaches, and key technical findings.
-- Developed experience in extracting relevant information from academic papers and organizing technical concepts for research purposes.
-
-### **Hardware Synthesis & Analysis**
-
-- Worked with HLS-based hardware development workflows involving source code, synthesis, and resource utilization reports.
-- Examined synthesis reports to understand FPGA resource usage and hardware implementation characteristics.
-
----
-
-## 🔗 PROJECT LINKS
-
-- **GitHub Profile:** [Taeyoonkin1g](https://github.com/Taeyoonkin1g)
-- **Ultrasonic ToF Measurement System:** [Repository](https://github.com/Taeyoonkin1g/Ultrasonic-ToF-Dimension-Measurement)
