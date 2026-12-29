@@ -4,8 +4,6 @@
 >
 > 📍 Gyeongsangnam-do, Republic of Korea
 >
-> 📞 Phone: +82-10-3679-3697
->
 > ✉️ Email: [kangty1010@gmail.com](mailto:kangty1010@gmail.com)
 >
 > 🔗 GitHub: [Taeyoonkin1g](https://github.com/Taeyoonkin1g)
@@ -16,7 +14,7 @@
 
 - **Semiconductor Devices & Reliability:** Semiconductor Device Physics, Electrical Characterization, Reliability Analysis
 - **FPGA & Hardware Acceleration:** High-Level Synthesis (HLS), FPGA Resource Optimization, Hardware Implementation
-- **Neuromorphic Computing:** Spiking Neural Networks (SNN), Neuromorphic Hardware Architectures
+- **Neuromorphic & Unconventional Computing:** Spiking Neural Networks (SNN), Neuromorphic Hardware Architectures, Memristive Devices
 - **Semiconductor Packaging:** Extreme Environment Electronics, Thermal/Mechanical Reliability, Advanced Packaging Technologies
 
 ---
@@ -62,15 +60,23 @@
 - **Period:** Fall 2020 / Fall 2021
 - Awarded based on academic performance.
 
-### **Bronze Prize – Creative Embedded System Competition**
+### **Encouragement Award – Raspberry Pi Education Program**
 
 - **Organization:** Engineering Education Innovation Center, Gyeongsang National University
 - **Date:** August 2020
-- Awarded for an embedded system project based on Raspberry Pi and ultrasonic sensing.
+- Awarded to a 3-person team for an embedded system project based on Raspberry Pi and ultrasonic sensing.
 
 ---
 
 ## 🔬 RESEARCH EXPERIENCE
+
+### **Winter Research Intern | Gwangju Institute of Science and Technology (GIST)**
+
+**Department of Semiconductor Engineering, Laboratory of Prof. Dongseok Kwon**
+
+*December 2026 – Present*
+
+- Literature study on **memristor devices** and preparation of research paper presentations.
 
 ### **Undergraduate Researcher | Gyeongsang National University**
 
@@ -110,7 +116,7 @@
 
 **Extreme Environment Semiconductor Capstone / Industry–Academia Team Project, Gyeongsang National University** (Advisor: Prof. Yang, Dept. of Chemical Engineering; 5-member team)
 
-*September 2026 – Present*
+*September 2026 – December 2026*
 
 #### Project Overview
 
@@ -118,14 +124,16 @@ Comparing a rigid polystyrene (PS) and an elastomeric SEBS top protective layer 
 
 #### Contributions
 
-- Surveyed and compared **thermal-cycling test conditions** in the literature (temperature range, ramp rate, dwell time, cycle count, atmosphere; ISOS-T-3 and space-oriented studies) to propose screening conditions.
-- Reviewed published **spin-coating and drying conditions** for PS and SEBS layers, separating reported values from unreported ones.
-- Took part in team practice of **perovskite precursor preparation, spin-coating, and anti-solvent treatment**.
-- Contributing to the preliminary PS/SEBS coating trials, initial XRD comparison, and the mid-term presentation (in progress; thermal-cycling results not yet obtained).
+- Served as **research and literature lead** in a 5-member team; prepared the proposal and presentation for the first advisor meeting.
+- Surveyed published **thermal-cycling test conditions** (temperature range, ramp rate, dwell time, cycle count, atmosphere; ISOS-T-3) and proposed a −40 to 85 °C first screening range.
+- Selected comparable polymers by **degree of polymerization** (PS and SEBS).
+- Verified published **spin-coating and drying conditions** for PS and SEBS layers; practiced perovskite spin-coating with anti-solvent treatment.
+- Wrote the **mid-term presentation script** and Q&A sheet.
+- Team work included **XRD, GIWAXS, SEM, and UV–Vis** characterization of coated films before thermal cycling.
 
 ### **Ultrasonic Time-of-Flight (ToF) Based Real-Time Dimensional Measurement System**
 
-**Gyeongsang National University – Creative Embedded System Competition**
+**Gyeongsang National University – Raspberry Pi Education Program (3-person team)**
 
 *July 2020 – August 2020*
 
@@ -143,7 +151,7 @@ Developed an embedded measurement system using Raspberry Pi and ultrasonic sensi
 - Displayed measurement results through the LCD interface.
 - Performed basic sensor measurement and calibration during the experimental process.
 - Gained practical experience in embedded programming, sensor interfacing, hardware integration, measurement systems, and experimental debugging.
-- Received the **Bronze Prize** in the Creative Embedded System Competition.
+- Received an **Encouragement Award** in the Raspberry Pi education program.
 
 **GitHub Repository:**  
 [Ultrasonic-ToF-Dimension-Measurement](https://github.com/Taeyoonkin1g/Ultrasonic-ToF-Dimension-Measurement)
@@ -195,7 +203,7 @@ Developed an embedded measurement system using Raspberry Pi and ultrasonic sensi
 ## 📜 CERTIFICATIONS & TRAINING
 
 - **IBM Enterprise Design Thinking Practitioner** — IBM (September 2026)
-- **Semiconductor FAB Training** — course completed (certificate requested, October 2026)
+- **Semiconductor Fab Equipment & Process Practical Training (10 h)** — GNU Semiconductor Specialized University Project Group (October 2026)
 
 ---
 
